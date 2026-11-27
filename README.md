@@ -4,9 +4,11 @@ One page that shows whether the services you care about are having trouble.
 
 Live at https://hanshugli.github.io/statusboard/
 
+See [tool.md](tool.md) for what the app does, where its data lives and its limits.
+
 ## What it reads
 
-Each service is read from the status feed it publishes about itself (most use a hosted status page with a summary feed; Slack and Google have their own). The page reads them straight from the browser, once a minute while it is open. There is no server.
+Each service is read from the status feed it publishes about itself (most use a hosted status page with a summary feed; Slack and Google have their own). The page reads them straight from the browser, once a minute while it is open and in view, and again when you come back to it. There is no server.
 
 It does **not** read Downdetector. Downdetector does not allow programs to read its pages, so each service only has a link that opens Downdetector for you.
 
